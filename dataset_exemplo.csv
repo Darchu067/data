@@ -1,0 +1,7 @@
+id,data_coleta,origem,valor,categoria,observacoes
+1,2024-01-15 10:00:00,API Externa,1500.50,Vendas,Dados coletados via n8n
+2,2024-01-15 11:00:00,Webhook,2300.75,Vendas,Dados coletados via n8n
+3,2024-01-15 12:00:00,Arquivo CSV,1800.25,Marketing,Dados coletados via n8n
+4,2024-01-16 09:00:00,API Externa,2100.00,Vendas,Dados coletados via n8n
+5,2024-01-16 10:00:00,Webhook,1750.30,Marketing,Dados coletados via n8n
+
